@@ -1,0 +1,17 @@
+# Local secrets / session material
+cookies.local.json
+*.cookies.local.json
+.env
+*.env.local
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Tooling and OS noise
+.pytest_cache/
+.DS_Store
